@@ -1,0 +1,10 @@
+{
+  "name": "EnglishPro LMS",
+  "short_name": "EnglishPro",
+  "description": "A professional English learning platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": []
+}
